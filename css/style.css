@@ -213,6 +213,7 @@ a {
 .feature__stat {
   display: inline-flex;
   align-items: baseline;
+  flex-wrap: nowrap;
   gap: 10px;
   background: var(--beige-soft);
   border: 1px solid var(--beige-dark);
@@ -223,6 +224,8 @@ a {
 }
 
 .feature__stat strong {
+  flex-shrink: 0;
+  white-space: nowrap;
   font-family: 'Gowun Batang', serif;
   font-size: 1.15rem;
   color: var(--brown-deep);
