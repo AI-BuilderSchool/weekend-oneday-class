@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>신청하기 | 주말 원데이 클래스</title>
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<div class="apply">
+  <div class="apply__card">
+    <a href="index.html" class="apply__back">&larr; 돌아가기</a>
+
+    <form class="apply__form" id="applyForm">
+      <h1>신청하기</h1>
+      <p>몇 가지만 알려주시면 자리를 준비해 둘게요.</p>
+
+      <div class="field-group">
+        <label class="field-label">참여 형태</label>
+        <div class="pill-options">
+          <input type="radio" name="companion" id="companion-alone" value="혼자" checked>
+          <label for="companion-alone">혼자 참여</label>
+
+          <input type="radio" name="companion" id="companion-together" value="함께">
+          <label for="companion-together">함께 참여</label>
+        </div>
+      </div>
+
+      <div class="field-group">
+        <label class="field-label">클래스 선택</label>
+        <div class="pill-options">
+          <input type="radio" name="classType" id="class-baking" value="홈베이킹">
+          <label for="class-baking">홈베이킹<small>매주 토요일</small></label>
+
+          <input type="radio" name="classType" id="class-coffee" value="커피 브루잉">
+          <label for="class-coffee">커피 브루잉<small>매주 일요일</small></label>
+        </div>
+      </div>
+
+      <div class="field-group">
+        <p class="field-label">희망 날짜</p>
+        <div class="calendar" id="calendar">
+          <p class="calendar__notice" id="calendarNotice">먼저 클래스를 선택해주세요</p>
+          <div class="calendar__box" id="calendarBox">
+            <div class="calendar__header">
+              <button type="button" class="calendar__nav" id="prevMonth" aria-label="이전 달">&lsaquo;</button>
+              <span class="calendar__month" id="calendarMonth"></span>
+              <button type="button" class="calendar__nav" id="nextMonth" aria-label="다음 달">&rsaquo;</button>
+            </div>
+            <div class="calendar__weekdays">
+              <span>일</span><span>월</span><span>화</span><span>수</span><span>목</span><span>금</span><span>토</span>
+            </div>
+            <div class="calendar__grid" id="calendarGrid"></div>
+          </div>
+        </div>
+        <input type="hidden" id="date" name="date">
+      </div>
+
+      <div class="field-group">
+        <p class="field-label">희망 시간대</p>
+        <div class="time-options" id="timeOptions">
+          <button type="button" class="time-btn" data-time="10:00" disabled>오전 10시</button>
+          <button type="button" class="time-btn" data-time="14:00" disabled>오후 2시</button>
+          <button type="button" class="time-btn" data-time="18:00" disabled>오후 6시</button>
+        </div>
+        <input type="hidden" id="time" name="time">
+      </div>
+
+      <div class="field-group">
+        <label class="field-label" for="name">이름</label>
+        <input type="text" id="name" name="name" placeholder="이름을 입력해 주세요" required>
+      </div>
+
+      <div class="field-group">
+        <label class="field-label" for="phone">연락처</label>
+        <input type="tel" id="phone" name="phone" placeholder="010-0000-0000" required>
+      </div>
+
+      <button type="submit" class="btn-submit" disabled>신청 완료하기</button>
+    </form>
+
+    <div class="apply__success" id="applySuccess">
+      <h2>신청이 접수되었어요</h2>
+      <p>이번 주말, 각자의 속도로 채우는 시간에서 만나요.<br>안내 연락은 곧 드릴게요.</p>
+      <br>
+      <a href="index.html" class="apply__back">&larr; 메인으로 돌아가기</a>
+    </div>
+  </div>
+</div>
+
+<script src="js/script.js"></script>
+</body>
+</html>
