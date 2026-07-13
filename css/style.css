@@ -564,7 +564,18 @@ input:focus {
   display: none;
 }
 
+/* ---------- Mobile line breaks ---------- */
+.mobile-break {
+  display: none;
+}
+
 /* ---------- Responsive ---------- */
+@media (max-width: 600px) {
+  .mobile-break {
+    display: block;
+  }
+}
+
 @media (max-width: 860px) {
   .feature {
     grid-template-columns: 1fr;
